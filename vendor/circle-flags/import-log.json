@@ -1,6 +1,6 @@
 {
-  "importedAt": "2026-11-01T17:58:49.721Z",
-  "source": "/tmp/iconatlas-github-H07EL2/snapshot.zip",
+  "importedAt": "2026-12-07T19:44:48.163Z",
+  "source": "/tmp/iconatlas-github-xp0Qvx/snapshot.zip",
   "imported": [
     "ad",
     "ae",
@@ -95,6 +95,7 @@
     "eh",
     "er",
     "es-ar",
+    "es-as",
     "es-ce",
     "es-cn",
     "es-ct",
@@ -450,1229 +451,1229 @@
   "skippedDuplicates": [],
   "renamedVariants": [
     {
-      "file": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ar.svg",
+      "file": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ar.svg",
       "name": "ar-2"
     },
     {
-      "file": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ie.svg",
+      "file": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ie.svg",
       "name": "ie-2"
     },
     {
-      "file": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/io.svg",
+      "file": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/io.svg",
       "name": "io-2"
     },
     {
-      "file": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/la.svg",
+      "file": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/la.svg",
       "name": "la-2"
     },
     {
-      "file": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/mr.svg",
+      "file": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/mr.svg",
       "name": "mr-2"
     }
   ],
   "rejected": [
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/ac.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/ac.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/bq.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/bq.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/bv.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/bv.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/cn-hk.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/cn-hk.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/cp.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/cp.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/dg.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/dg.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/ea.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/ea.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/eu.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/eu.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/fx.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/fx.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/hm.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/hm.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/ic.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/ic.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/aa.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/aa.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ab.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ab.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/af.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/af.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ak.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ak.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/am.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/am.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/an.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/an.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/as.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/as.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/av.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/av.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ay.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ay.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/az.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/az.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ba.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ba.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/be.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/be.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/bg.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/bg.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/bi.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/bi.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/bm.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/bm.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/bn.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/bn.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/bo.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/bo.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/br.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/br.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/bs.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/bs.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ca.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ca.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ce.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ce.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ceb.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ceb.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ch.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ch.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/chm.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/chm.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ckb.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ckb.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/co.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/co.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/cs.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/cs.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/cv.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/cv.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/cy.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/cy.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/da.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/da.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/de.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/de.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/dv.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/dv.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/dz.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/dz.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ee.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ee.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/el.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/el.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/en-gb.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/en-gb.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/en.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/en.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/es-es.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/es-es.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/es.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/es.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/et.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/et.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/eu.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/eu.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/fa.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/fa.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/fi.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/fi.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/fil.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/fil.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/fj.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/fj.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/fo.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/fo.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/fr.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/fr.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/fy.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/fy.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ga.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ga.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/gd.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/gd.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/gl.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/gl.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/gn.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/gn.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/gu.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/gu.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/gv.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/gv.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ha.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ha.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/haw.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/haw.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/he.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/he.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/hi.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/hi.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/hmn.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/hmn.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ho.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ho.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/hr.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/hr.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ht.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ht.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/hu.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/hu.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/hy.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/hy.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/id.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/id.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ig.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ig.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ilo.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ilo.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/is.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/is.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/it.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/it.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ja.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ja.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/jv.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/jv.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ka.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ka.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/kg.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/kg.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ki.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ki.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/kk.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/kk.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/kl.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/kl.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/km.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/km.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/kn.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/kn.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ko.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ko.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/kr.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/kr.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/kri.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/kri.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ks.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ks.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ku.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ku.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/kv.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/kv.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/kw.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/kw.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ky.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ky.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/lb.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/lb.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/lg.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/lg.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ln.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ln.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/lo.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/lo.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/lt.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/lt.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/lu.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/lu.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/lus.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/lus.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/lv.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/lv.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/mg.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/mg.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/mh.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/mh.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/mi.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/mi.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/mk.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/mk.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ml.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ml.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/mn.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/mn.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/mni.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/mni.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/mrj.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/mrj.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ms.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ms.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/mt.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/mt.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/my.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/my.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/na.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/na.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/nb.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/nb.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/nd.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/nd.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ne.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ne.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/nl.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/nl.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/nn.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/nn.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/no.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/no.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/nr.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/nr.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ny.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ny.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/oc.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/oc.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/om.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/om.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/or.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/or.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/os.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/os.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/oto.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/oto.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/pa.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/pa.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/pap.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/pap.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/pl.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/pl.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/pms.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/pms.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ps.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ps.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/pt-pt.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/pt-pt.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/pt.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/pt.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/qu.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/qu.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/rm.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/rm.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/rn.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/rn.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ro.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ro.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ru.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ru.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/rw.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/rw.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/sc.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/sc.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/sd.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/sd.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/se.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/se.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/sg.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/sg.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/si.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/si.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/sk.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/sk.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/sl.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/sl.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/sm.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/sm.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/sn.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/sn.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/so.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/so.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/sq.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/sq.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/sr.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/sr.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ss.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ss.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/st.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/st.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/su.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/su.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/sv.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/sv.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/sw.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/sw.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ta.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ta.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/te.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/te.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/tg.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/tg.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/th.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/th.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ti.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ti.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/tk.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/tk.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/tl.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/tl.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/tn.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/tn.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/to.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/to.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/tr.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/tr.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/translingual.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/translingual.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/tt.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/tt.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ty.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ty.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/udm.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/udm.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ug.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ug.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/uk.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/uk.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/ur.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/ur.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/uz.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/uz.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/vi.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/vi.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/xh.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/xh.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/xx.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/xx.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/yo.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/yo.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/yua.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/yua.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/zh.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/zh.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/language/zu.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/language/zu.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/other/chequered.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/other/chequered.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/other/jolly_roger.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/other/jolly_roger.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/other/un.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/other/un.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/sh.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/sh.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/sj.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/sj.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/su.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/su.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/ta.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/ta.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/uk.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/uk.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/um.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/um.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/un.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/un.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/us-as.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/us-as.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/us-gu.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/us-gu.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/us-mp.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/us-mp.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/us-pr.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/us-pr.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/us-um.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/us-um.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]
     },
     {
-      "name": "circle-flags-379588b5da95482d6bbf10bd45644a35b0609ea6/flags/us-vi.svg",
+      "name": "circle-flags-0f94d537e974943ed747e05f9f2c97b4320f85b4/flags/us-vi.svg",
       "issues": [
         "<input>:1:1: Non-whitespace before first tag."
       ]

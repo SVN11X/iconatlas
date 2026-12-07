@@ -7,7 +7,7 @@
     "type": "svg-folder",
     "path": "vendor/circle-flags/svg",
     "upstream": "https://github.com/HatScripts/circle-flags",
-    "commit": "379588b5da95482d6bbf10bd45644a35b0609ea6"
+    "commit": "0f94d537e974943ed747e05f9f2c97b4320f85b4"
   },
   "owner": "HatScripts",
   "homepage": "https://github.com/HatScripts/circle-flags",
@@ -30,5 +30,5 @@
   "brandMatching": false,
   "restrictions": [],
   "attribution": "HatScripts",
-  "reviewed": "2026-11-01"
+  "reviewed": "2026-12-07"
 }
