@@ -1,0 +1,23 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../iconatlas/docs/images
+
+diagrams:
+  capture-search:
+    format: capture
+    file: search
+    date: 2026-12-30
+    title: {es: "¿Cómo se busca un icono?", en: "How do you look for an icon?"}
+    alt:
+      es: "La página de IconAtlas con la búsqueda hana cloud y una lista de iconos encontrados."
+      en: "The IconAtlas page with the search hana cloud and a list of the icons it found."
+
+  how-it-works:
+    format: steps
+    title: {es: "¿De dónde sale cada icono?", en: "Where does each icon come from?"}
+    alt:
+      es: "Las bibliotecas de iconos entran en un catálogo, el navegador busca en él y tú descargas el icono."
+      en: "The icon libraries go into a catalog, the browser searches it and you download the icon."
+    cards:
+      - {role: neutral, icon: folder, es: ["Bibliotecas", "con su licencia"], en: ["Libraries", "with their license"]}
+      - {role: work, icon: database, es: ["Catálogo", "un solo índice"], en: ["Catalog", "a single index"]}
+      - {role: ok, icon: download, es: ["Descarga", "SVG, PNG o ZIP"], en: ["Download", "SVG, PNG or ZIP"]}
